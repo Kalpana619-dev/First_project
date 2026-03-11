@@ -1,3 +1,3 @@
 # First_project
 This is my first repository
-Author - kalpana
+Author - kalpana (learning git)
